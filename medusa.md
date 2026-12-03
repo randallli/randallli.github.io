@@ -18,7 +18,7 @@ redirect_from:
   - /METATOPIA
 ---
 
-Hello — you probably just saw this at Metatopia.
+Hello — you probably just saw this at PAX Unplugged.
 
 <a class="btn btn-lg btn-block" href="https://testflight.apple.com/join/zZGWeaJv" style="background-color:#008AFF;border-color:#008AFF;color:#fff;font-weight:600;padding:0.9rem 1rem;margin:1.5rem 0 0.75rem;">Install the beta on iPhone&nbsp;→</a>
 
