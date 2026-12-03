@@ -20,7 +20,7 @@ redirect_from:
 
 Hello — you probably just saw this at Metatopia.
 
-<a class="btn btn-lg btn-block" href="https://testflight.apple.com/join/c3nXFFU2" style="background-color:#008AFF;border-color:#008AFF;color:#fff;font-weight:600;padding:0.9rem 1rem;margin:1.5rem 0 0.75rem;">Install the beta on iPhone&nbsp;→</a>
+<a class="btn btn-lg btn-block" href="https://testflight.apple.com/join/zZGWeaJv" style="background-color:#008AFF;border-color:#008AFF;color:#fff;font-weight:600;padding:0.9rem 1rem;margin:1.5rem 0 0.75rem;">Install the beta on iPhone&nbsp;→</a>
 
 <p style="text-align:center;color:#777;font-size:0.9rem;margin-bottom:2rem;">Works with TestFlight, Apple's free beta app — the link walks you through it.</p>
 
